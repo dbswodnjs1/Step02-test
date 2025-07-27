@@ -1,6 +1,7 @@
+<%@page import="dto.UserDto"%>
+<%@page import="dao.UserDao"%>
 <%@page import="org.mindrot.jbcrypt.BCrypt"%>
-<%@page import="test.dao.UserDao"%>
-<%@page import="test.dto.UserDto"%>
+
 <%@ page language="java" contentType="text/html; charset=UTF-8"
     pageEncoding="UTF-8"%>
 <%
@@ -24,32 +25,30 @@
 		session.removeAttribute("userName");
 	}
 	//5. 일치하지 않는다면 에러정보를 응답하고 다시 입력할수 있도록 한다.
+	
+	System.out.println("입력된 기존 비밀번호: " + password);
+	System.out.println("DB 저장된 해시 비밀번호: " + dto.getPassword());
+	System.out.println("BCrypt.checkpw 결과: " + isValid);
 %>
 <!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
-<title>/user/update-password.jsp</title>
+<title>update-password2.jsp</title>
 </head>
 <body>
 	<div class="container">
 		<%if(isValid){ %>
 			<p>
 				<strong><%=userName %></strong> 님의 비밀번호가 수정되고 로그 아웃 되었습니다.
-				<a href="loginform.jsp?url=${pageContext.request.contextPath }/user/info.jsp">다시 로그인</a>
+				<a href="loginform2.jsp?url=${pageContext.request.contextPath }/user/info2.jsp">다시 로그인</a>
 			</p>
 		<%}else{ %>
 			<p>
 				기존 비밀 번호가 일치 하지 않습니다. 다시 입력해 주세요.
-				<a href="edit-password.jsp">확인</a>
+				<a href="edit-password2.jsp">확인</a>
 			</p>
 		<%} %>
 	</div>
 </body>
 </html>
-
-
-
-
-
-

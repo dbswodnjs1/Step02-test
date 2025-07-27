@@ -1,3 +1,4 @@
+
 <%@ page language="java" contentType="text/html; charset=UTF-8"
     pageEncoding="UTF-8"%>
 <!DOCTYPE html>
@@ -9,7 +10,7 @@
 <body>
 	<div class="container">
 		<h1>비밀번호 수정 양식</h1>
-		<form action="update-password.jsp" method="post" id="editForm">
+		<form action="update-password2.jsp" method="post" id="editForm">
 			<div>
 				<label for="password">기존 비밀번호</label>
 				<input type="password" name="password" id="password"/>
@@ -20,7 +21,7 @@
 			</div>
 			<div>
 				<label for="newPassword2">새 비밀번호 확인</label>
-				<input type="password" id="newPassword2"/>
+				<input type="password" name="newPassword2" id="newPassword2"/>
 			</div>
 			<button type="submit">수정하기</button>
 		</form>
@@ -52,18 +53,8 @@
 				alert("새 비밀번호를 확인란과 동일하게 입력하세요!");
 				e.preventDefault();
 			}
+			
 		});
 	</script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-

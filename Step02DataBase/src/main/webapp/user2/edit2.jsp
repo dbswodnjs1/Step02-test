@@ -1,5 +1,6 @@
-<%@page import="test.dto.UserDto"%>
-<%@page import="test.dao.UserDao"%>
+<%@page import="dao.UserDao"%>
+<%@page import="dto.UserDto"%>
+
 <%@ page language="java" contentType="text/html; charset=UTF-8"
     pageEncoding="UTF-8"%>
 <%
@@ -16,21 +17,15 @@
 <body>
 	<div class="container">
 		<h1>가입정보 수정 양식</h1>
+		
+		
 		<%-- 
 			input type="file" 이 있는 form 의 전송 방식은 다르다
 			따라서 enctype="multipart/form-data" 속성을 form 에 추가해준다.
 			서버에서 해당 요청을 처리하는 방법도 다르기 때문에 jsp 가 아닌 서블릿에서 처리를 하자 
 		--%>
-		<form action="${pageContext.request.contextPath }/user/update" method="post" 
+		<form action="${pageContext.request.contextPath }/user2/update2" method="post" 
 			enctype="multipart/form-data">
-			<div>
-				<label for="userName">아이디</label>
-				<input type="text" name="userName" value="<%=dto.getUserName() %>" readonly/>
-			</div>
-			<div>
-				<label for="email">이메일</label>
-				<input type="email" name="email" value="<%=dto.getEmail() %>" />
-			</div>
 			<div>
 				<label>프로필 이미지</label>
 				<div>
@@ -38,13 +33,43 @@
 						<%if(dto.getProfileImage() == null){ %>
 							<i style="font-size:100px;" class="bi bi-person-circle"></i>
 						<%}else{ %>
-							<img src="${pageContext.request.contextPath }/upload/<%=dto.getProfileImage() %>" 
+							<img src="${pageContext.request.contextPath }/upload2/<%=dto.getProfileImage() %>" 
 							style="width:100px;height:100px;border-radius:50%;"/>
 						<%} %>
 					</a>
 				</div>
 				<input type="file" name="profileImage" accept="image/*" style="display:none;"/>
 			</div>
+		
+			<div>
+				<label for="userName">이름</label>
+				<input type="text" name="userName" value="<%=dto.getName() %>" readonly/>
+			</div>
+			<div>
+				<label for="branchNum">지점 번호</label>
+				<input type="text" name="branchNum" value="<%=dto.getBranchNum() == null ? "" : dto.getBranchNum() %>" />
+			</div>
+			
+			<div>
+				<label for="phoneNum">개인 번호</label>
+				<input type="text" name="phoneNum" value="<%=dto.getPhoneNum() == null ? "" : dto.getPhoneNum() %>" />
+			</div>
+			
+			<div>
+				<label for="grade">직급</label>
+				<input type="text" name="grade" value="<%=dto.getGrade() == null ? "" : dto.getGrade() %>" />
+			</div>
+			
+			<div>
+				<label for="myLocation">집 주소</label>
+				<input type="text" name="myLocation" value="<%=dto.getMyLocation() == null ? "" : dto.getMyLocation() %>" />
+			</div>
+			
+			<div>
+				<label for="branchLocation">지점 주소</label>
+				<input type="text" name="branchLocation" value="<%=dto.getBranchLocation() == null ? "" : dto.getBranchLocation() %>" />
+			</div>
+			
 			<button type="submit">수정확인</button>
 			<button type="reset">취소</button>
 		</form>
@@ -76,10 +101,3 @@
 	</script>
 </body>
 </html>
-
-
-
-
-
-
-
