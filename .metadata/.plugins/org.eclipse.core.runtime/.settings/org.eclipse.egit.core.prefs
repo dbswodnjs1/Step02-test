@@ -1,4 +1,5 @@
-GitRepositoriesView.GitDirectories=C\:\\playground\\web_work4\\acorn202505_web_work\\.git;
-GitRepositoriesView.GitDirectories.relative=acorn202505_web_work\\.git;
+GitRepositoriesView.GitDirectories=C\:\\playground\\web_work4\\.git;C\:\\playground\\web_work4\\acorn202505_web_work\\.git;
+GitRepositoriesView.GitDirectories.relative=.git;acorn202505_web_work\\.git;
 RepositoryGroups.uuids=
+core_autoIgnoreDerivedResources=false
 eclipse.preferences.version=1

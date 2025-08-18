@@ -4,7 +4,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>admin/index.jsp</title>
+<title>/admin/index.jsp</title>
 </head>
 <body>
 	<div class="container">

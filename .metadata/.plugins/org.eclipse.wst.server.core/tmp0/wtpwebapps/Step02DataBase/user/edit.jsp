@@ -43,6 +43,7 @@
 						<%} %>
 					</a>
 				</div>
+				<!-- type="file" 말고 multiple 속성을 추가 하면 여러개의 파일을 하나의 name 으로 전송 할 수 있다-->
 				<input type="file" name="profileImage" accept="image/*" style="display:none;"/>
 			</div>
 			<button type="submit">수정확인</button>

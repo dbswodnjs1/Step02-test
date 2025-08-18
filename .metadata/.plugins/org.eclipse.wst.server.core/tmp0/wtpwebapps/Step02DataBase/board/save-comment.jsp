@@ -37,7 +37,7 @@
 		dto.setGroupNum(groupNum); //대 댓글은 전송된 그룹번호가 댓글의 그룹 번호 이다
 	}
 	
-	
+		
 	//DB 에 저장하고 
 	boolean isSuccess=CommentDao.getInstance().insert(dto);
 	//응답한다 (리다일렉트:새로운 경로로 요청을 다시 하라고 응답)

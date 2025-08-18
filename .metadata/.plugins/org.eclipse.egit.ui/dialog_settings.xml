@@ -21,5 +21,29 @@
 		<item key="sortItemState" value="false"/>
 	</section>
 	<section name="GitCommitMessageComponent">
+		<list key="C:\playground\project_work2\project01_erp\.git">
+			<item value="false"/>
+			<item value="yoonjaewon &lt;jikim1032@naver.com&gt;"/>
+			<item value="# WARNING: head commit changed in the meantime&#x0D;&#x0A;&#x0D;&#x0A;Merge remote-tracking branch &apos;upstream/develop&apos; into feature/b.info/yjw&#x0A;&#x0A;# Conflicts:&#x0A;#&#x09;.classpath&#x0A;#&#x09;src/main/java/branch/servlet/UserUpdateServlet.java&#x0A;#&#x09;src/main/webapp/WEB-INF/web.xml&#x0A;"/>
+			<item value="yoonjaewon &lt;jikim1032@naver.com&gt;"/>
+			<item value="0000000000000000000000000000000000000000"/>
+			<item value="0"/>
+			<item value="false"/>
+			<item value="#"/>
+		</list>
+	</section>
+	<section name="org.eclipse.egit.ui.internal.merge.MergeResultDialog.dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="368"/>
+		<item key="DIALOG_Y_ORIGIN" value="381"/>
+		<item key="DIALOG_WIDTH" value="984"/>
+		<item key="DIALOG_HEIGHT" value="203"/>
+		<item key="DIALOG_FONT_NAME" value="1|맑은 고딕|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|맑은 고딕"/>
+	</section>
+	<section name="org.eclipse.egit.ui.internal.dialogs.MergeTargetSelectionDialog.dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="594"/>
+		<item key="DIALOG_Y_ORIGIN" value="57"/>
+		<item key="DIALOG_WIDTH" value="532"/>
+		<item key="DIALOG_HEIGHT" value="689"/>
+		<item key="DIALOG_FONT_NAME" value="1|맑은 고딕|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|맑은 고딕"/>
 	</section>
 </section>
