@@ -10,7 +10,8 @@ import com.example.spring04.dto.MemberDto;
 
 // Dao 에는 보통 @Repository 어노테이션을 붙여서 bean 을 만든다 (내부적으로 추가 기능을 제공해준다)
 @Repository
-public class MemberDaoImpl implements MemberDao{
+public class MemberDaoImpl implements MemberDao{ 
+	      // MemberDaoImpl=> spring boot app 이 시작되는 시점에 spring이 직접 객체를 생성한다.
 	
 	//Mtbatis 를 사용 할 때 필요한 핵심 객체
 	@Autowired 
@@ -29,7 +30,9 @@ public class MemberDaoImpl implements MemberDao{
 		 *  List 의 generic type T 는 그때 그때 다르다
 		 *  resultType 이 바로 List 의 generic type 으로 설정 된다.
 		 */
-		List<MemberDto> list = session.selectList("member.selectAll");
+		List<MemberDto> list = session.selectList("member.selectAll"); //member → wapper namespace , selectAll → id
+
+
 		return list;
 	}
 	

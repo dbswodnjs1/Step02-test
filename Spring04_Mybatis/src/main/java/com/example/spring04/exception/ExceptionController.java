@@ -34,4 +34,7 @@ public class ExceptionController {
 		return "error/member-exception";
 		
 	}	
+	
+	
+	
 }

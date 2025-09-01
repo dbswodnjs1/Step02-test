@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>/templates/book/list.html</title>
+</head>
+<body>
+<div class="container">
+		<h1>책 목록입니다.</h1>
+		<a th:href="@{/book/new-form}">책 추가</a>
+		<table>
+			<thead>
+				<tr>
+					<th>번호</th>
+					<th>책 제목</th>
+					<th>저사</th>
+					<th>출판사</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr th:each="tmp : ${list}">
+					<td th:text="${tmp.num }"></td>
+					<td th:text="${tmp.title }"></td>
+					<td th:text="${tmp.author }"></td>
+					<td th:text="${tmp.publisher }"></td>
+					<td>
+						<a th:href="@{/book/delete(num=${tmp.num })}">삭제</a>
+							 
+					</td>
+					<td>
+						<a th:href="@{/book/edit(num=${tmp.num })}">수정</a>  
+					</td>
+				</tr>
+						<a th:href="@{/}">인덱스로</a>
+			</tbody>
+		</table>
+	</div>
+</body>
+</html>

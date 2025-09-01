@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>회원 추가</title>
+<th:block th:insert="/include/resource :: bootstrap"></th:block>
+</head>
+<body>
+<div class="container mt-5" style="max-width: 500px;">
+    <h1 class="h4 mb-4 text-center">회원 추가 양식</h1>
+
+    <form th:action="@{/member/save}" method="post" class="border p-4 rounded shadow-sm bg-light">
+        <div class="mb-3">
+            <label for="name" class="form-label">이름</label>
+            <input type="text" name="name" id="name" class="form-control" placeholder="이름을 입력하세요" required />
+        </div>
+
+        <div class="mb-3">
+            <label for="addr" class="form-label">주소</label>
+            <input type="text" name="addr" id="addr" class="form-control" placeholder="주소를 입력하세요" required />
+        </div>
+
+        <div class="d-grid">
+            <button type="submit" class="btn btn-primary">저장</button>
+        </div>
+    </form>
+
+    <div class="mt-3 text-center">
+        <a th:href="@{/member/list}" class="btn btn-link">회원 목록으로</a>
+    </div>
+</div>
+</body>
+</html>

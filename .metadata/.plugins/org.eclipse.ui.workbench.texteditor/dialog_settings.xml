@@ -11,24 +11,28 @@
 	<section name="java.lang.Class">
 		<item key="replaceBarOpen" value="true"/>
 		<list key="findhistory">
-			<item value="depen"/>
-			<item value=".windows"/>
-			<item value="fileLocation"/>
-			<item value="filesLocation"/>
-			<item value="upload"/>
-			<item value="HEAD"/>
-			<item value="chain"/>
-			<item value="head"/>
-			<item value="br"/>
-			<item value="card"/>
-			<item value="comment"/>
+			<item value="respon"/>
+			<item value="search"/>
+			<item value="viewCo"/>
+			<item value="detail"/>
+			<item value="submit"/>
+			<item value="edit"/>
+			<item value="검색"/>
+			<item value="file"/>
+			<item value="검색어"/>
+			<item value="pla"/>
+			<item value="dto.keyword"/>
+			<item value="key"/>
+			<item value="keyword"/>
+			<item value="value"/>
+			<item value="yes"/>
 		</list>
 	</section>
 	<section name="org.eclipse.wst.html.ui.internal.preferences.ui.HTMLTemplatePreferencePage$HTMLEditTemplateDialog_dialogBounds">
 		<item key="DIALOG_X_ORIGIN" value="248"/>
 		<item key="DIALOG_Y_ORIGIN" value="278"/>
-		<item key="DIALOG_WIDTH" value="524"/>
-		<item key="DIALOG_HEIGHT" value="347"/>
+		<item key="DIALOG_WIDTH" value="1042"/>
+		<item key="DIALOG_HEIGHT" value="613"/>
 		<item key="DIALOG_FONT_NAME" value="1|맑은 고딕|9.0|0|WINDOWS|1|-18|0|0|0|400|0|0|0|1|0|0|0|0|맑은 고딕"/>
 	</section>
 	<section name="org.eclipse.ui.texteditor.GotoLineAction$GotoLineDialog_dialogBounds">

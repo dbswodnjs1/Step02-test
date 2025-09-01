@@ -18,7 +18,6 @@ import lombok.RequiredArgsConstructor;
 public class MemberServiceImpl implements MemberService{
 	//의존 객체에 final 예약어를 붙이고 클래스에 @RequiredArgsConstructor 를
 	//붙이면 의존 객체를 전달 받은 생성자가 자동으로 만들어진다.
-	
 	private final MemberDao dao;
 	
 	
