@@ -11,6 +11,10 @@
 	<section name="java.lang.Class">
 		<item key="replaceBarOpen" value="true"/>
 		<list key="findhistory">
+			<item value="h2"/>
+			<item value="dependency"/>
+			<item value="int"/>
+			<item value="num"/>
 			<item value="res"/>
 			<item value="isLogin"/>
 			<item value="delete"/>
@@ -22,10 +26,6 @@
 			<item value="button"/>
 			<item value="dele"/>
 			<item value="insertI"/>
-			<item value="respon"/>
-			<item value="search"/>
-			<item value="viewCo"/>
-			<item value="detail"/>
 		</list>
 	</section>
 	<section name="org.eclipse.wst.html.ui.internal.preferences.ui.HTMLTemplatePreferencePage$HTMLEditTemplateDialog_dialogBounds">
