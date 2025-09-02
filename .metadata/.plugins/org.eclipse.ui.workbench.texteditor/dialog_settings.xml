@@ -11,21 +11,21 @@
 	<section name="java.lang.Class">
 		<item key="replaceBarOpen" value="true"/>
 		<list key="findhistory">
+			<item value="res"/>
+			<item value="isLogin"/>
+			<item value="delete"/>
+			<item value="anonymounseUser"/>
+			<item value="anonymounsUser"/>
+			<item value="update"/>
+			<item value="삭제"/>
+			<item value="Date"/>
+			<item value="button"/>
+			<item value="dele"/>
+			<item value="insertI"/>
 			<item value="respon"/>
 			<item value="search"/>
 			<item value="viewCo"/>
 			<item value="detail"/>
-			<item value="submit"/>
-			<item value="edit"/>
-			<item value="검색"/>
-			<item value="file"/>
-			<item value="검색어"/>
-			<item value="pla"/>
-			<item value="dto.keyword"/>
-			<item value="key"/>
-			<item value="keyword"/>
-			<item value="value"/>
-			<item value="yes"/>
 		</list>
 	</section>
 	<section name="org.eclipse.wst.html.ui.internal.preferences.ui.HTMLTemplatePreferencePage$HTMLEditTemplateDialog_dialogBounds">

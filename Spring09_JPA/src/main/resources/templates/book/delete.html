@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>/templates/book/delete.html</title>
+</head>
+<body>
+	<script>
+		alert("도서번호 [[${param.id}]]의 정보를 삭제 했습니다")
+		location.href="[[@{/book/list}]]";
+	</script>
+</body>
+</html>

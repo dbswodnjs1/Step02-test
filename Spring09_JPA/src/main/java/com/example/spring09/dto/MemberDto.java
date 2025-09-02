@@ -1,0 +1,48 @@
+package com.example.spring09.dto;
+
+
+
+import com.example.spring09.entity.Member;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Builder
+@AllArgsConstructor
+@NoArgsConstructor
+@Data
+public class MemberDto {
+	//Entity 와 같이 사용하기 위해 int 대신에 Integer 를 사용한다 (long 대신에 Long 을 사용)
+	private Integer num;
+	private String name;
+	private String addr;
+	
+	// Entity 를 매개변수로 전달 하면 dto 를 리턴하는 static 메소드 만들어 두기
+	public static MemberDto toDto(Member entity) {
+		return MemberDto.builder()
+				.num(entity.getNum())
+				.name(entity.getName())
+				.addr(entity.getAddr())
+				.build();
+		
+	}
+	
+	//객체의 필드에 저장된 값을 이용해서 Entity 객체를 만들어서 반환하는 non static 메소드
+	public Member toEntity() {
+		return Member.builder()
+				.num(this.num ) // null 일 가능성이 있다
+				.name(this.name)
+				.addr(addr) // 멤버 메소드안에서 this. 은 생략 가능한다
+				.build();
+				
+	}
+	
+	
+	
+	
+	
+	
+	
+}

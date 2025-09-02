@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<div class="container">
+		<p>
+			<strong th:text="${param.name }"></strong> 의 책 정보를 수정 했습니다.
+			<a th:href="@{/book/list}">목록보기</a>
+		</p>
+		
+	</div>
+</body>
+</html>
